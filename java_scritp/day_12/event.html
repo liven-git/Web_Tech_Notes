@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button  id="btn1">click me</button>
+
+    <button id="btn2"> summit</button>
+<button id="btn3"> changebcacground
+    colour</button>
+<button id="onmo">onmo</button>
+
+<button id="onkeyp"> onkeyp</button>
+
+<button id="btn4"> addevent</button>
+
+
+    <script>
+        // const btn1 = document.getElementById("btn1")
+        // btn1.onclick = function(){
+        //     document.writeln("hi my name is lokesh")
+
+        //     const btn1 = document.getElementById("btn1")
+        //     demo.style.backgroundcolour="green"
+
+            // }
+
+        //   const btn2 = document.getElementById("btn2")
+        //   btn2.onclick = function(){
+        //     btn2.style.backgroundColor = "orenge"
+        //   }
+
+        // const otp = document.getElementById("otp")
+        // otp.onclick = function(){
+        //     let otp1 =math.floor(math.ranndom()*1000)
+        //     alter(`my otp is ${otp1}`)
+        // }
+
+        const btn3 = document.getElementById("btn3")
+        btn3.onclick = function(e){
+          let otp1 =math.floor(math.ranndom()*1000) 
+          document.body.style.background = `#${num}`
+        }
+         
+        const onmo = document.getElementById("onmo")
+        onmo.onmouseover = function(){
+            document.writeln(" hy lokesh")
+        }
+
+        const onkeyp = document.getElementById("onkeyp")
+        onkeyp.onkeypress = function(){
+            document.writeln("enter key is : e.key")
+              document.writeln("enter key is : e.keycode")
+
+        }
+
+        function addevent(){
+            document.writeln("hy i am addevenlistner")
+
+            const btn4 = document.querySelector("#btn4")
+            btn4.addEventListener("click",addevent)
+        }
+
+
+        //promises
+
+    
+    </script>
+</body>
+</html>
+

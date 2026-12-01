@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container {
+            border: 1px solid;
+        }
+        #container {
+            height: 2000px;
+            width: 100%;
+            border: 1px solid;
+        }
+        .img {
+            height: 200px;
+            width: 200px;
+        }
+        /* static always stuck at the place  */
+
+        img1 {
+            position: static;
+            left: 100px;
+        }
+
+        img1 {
+            position: relative;
+            left: 100px;
+            top: 100px;
+
+        }
+
+         img2{
+            position: absolute;
+
+            top: 500px;
+            right: 100px; 
+
+         }
+
+         image4{
+            position: fixed; 
+        } 
+         image{
+            position: sticky;
+            top: 100px;
+        } 
+    </style>
+</head>
+<body>
+    <div id="container">
+    <img src="./day_2/images/dhoni.jpg" alt="dhoni" id="img1" class="img">
+    <img src="./day_2/images/hardik.jpg" alt="hardik" id="img1" class="img">
+    <img src="./day_2/images/rohit.webp" alt="rohit" id="img1" class="img">
+    <img src="./day_2/images/Virat+Kohli.webp" alt="virat" id="img1" class="img">
+        
+    </div>
+</body>
+</html>

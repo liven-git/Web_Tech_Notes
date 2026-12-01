@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        a:link{
+            background-color: red;
+        }
+        a:active{
+            color: burlywood;
+            background-color: yellow;
+        }
+        input[type="radio"]:checked{
+            height: 20px;
+            width: 20px;
+            accent-color: red;
+        
+        }
+        input[type="checkbox"]:checked{
+            height: 10px;
+            width: 10px;
+            accent-color: red;
+        }
+        input[type="text"]:focus{
+            height: 20px;
+            width: 50px;
+            color: red;
+            background-color: yellow;
+        }
+        button:hover{
+            transition: 2s ;
+            transform: scale(1.5);
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <a href="https://www.google.com">click for Google</a>
+    <br>
+    <label for="gen">Gender</label>
+    <input type="radio" name="gen">male
+    <input type="radio" name="gen">female
+    <input type="radio" name="gen">other
+
+    <br>
+
+    <label for="hob">Hobbies</label>
+    <input type="checkbox">playing
+     <input type="checkbox">dancing
+      <input type="checkbox">swimming
+      <br>
+      Address : <input type="text"><br>
+      <button type="submit">Submit</button>
+
+
+
+
+</body>
+</html>

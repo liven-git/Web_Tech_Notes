@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <input type="email" placeholder="lokesh@dh.com" id="email"><br>
+        <input type="password" placeholder="enter your password" id="pass">
+        <button id="btn">submit</button>
+
+        <br><br>
+
+        <input type="email" placeholder="enter email to search" id="email1">
+        <button id="btn1">getdata</button>
+        <p id="result"></p>
+    </form>
+
+    <script>
+        const btn = document.getElementById("btn");
+        btn.onclick = function(e) {
+            e.preventDefault(); // Prevents form submission and page refresh
+            const email = document.getElementById("email").value;
+            const pass = document.getElementById("pass").value;
+
+            if (email && pass) {
+                window.localStorage.setItem(email, pass);
+                alert("Data saved to localStorage");
+            } else {
+                alert("Please fill in both fields");
+            }
+        };
+
+        const btn1 = document.getElementById("btn1");
+        btn1.onclick = function(e) { // Fixed typo: onclick
+            e.preventDefault(); // Fixed typo: preventDefault
+            const email = document.getElementById("email1").value; // Fixed: target email1
+            const data = window.localStorage.getItem(email);
+
+            if (data !== null) {
+                document.getElementById("result").textContent = "Password: " + data;
+            } else {
+                document.getElementById("result").textContent = "Data not found";
+            }
+        };
+    </script>
+</body>
+</html>
+
+
+
+<!-- 
+hostion 
+closer 
+shallo copy and deep copy -->

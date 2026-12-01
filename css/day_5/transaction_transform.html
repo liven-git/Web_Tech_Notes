@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 200px;
+            width: 200px;
+            border: 1px solid;
+            margin: 50px;
+        }
+        #translate-box{
+            background-color: blue;
+            transition: trasform 5s;
+        }
+        #translate-box:hover{
+            transform: translate(100px,200px);
+        }
+        #scale-box{
+            background-color: brown;
+            transition: trasform 10s;
+        }
+        #scale-box:hover{
+            transform: scale(1.2);
+        }
+        #rotate-box{
+            background-color: yellow;
+            transition: transform 1s;
+
+        }
+        #rotate-box:hover{
+            transform: rotate(360deg);
+        }
+        #skew-box{
+            background-color: blue;
+            transition: transform 3s;
+        }
+        #skew-box:hover{
+            transform: 100deg ,200deg;
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div id="translate-box"></div>
+    <div id="scale-box" ></div>
+    <div id="rotate-box"></div>
+    <div id="skew-box"></div>
+    <div></div>
+</body>
+</html>
